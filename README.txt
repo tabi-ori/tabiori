@@ -8,3 +8,5 @@ STEP15.4.4 / v0.9.5: 同行者向け閲覧画面を改良。アプリ内登録�
 STEP 15.4.5 v0.9.7: shared trip registration; login returns to share page for confirmation. Home has provisional saved list.
 
 STEP 15.4.6: 共有旅行一覧、検索、絞り込み、並べ替え、更新、登録解除。
+
+STEP 16.3 v0.9.8: ミッション管理・達成・テンプレート。共有・統計・当日モード連携は次工程。
