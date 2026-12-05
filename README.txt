@@ -4,3 +4,5 @@ STEP15.3.9 / v0.9.3
 STEP15.4.3 / v0.9.4: 共有URL発行・簡易閲覧。同行者アプリ登録は次工程。既存SQL設定が必要。
 
 STEP15.4.4 / v0.9.5: 同行者向け閲覧画面を改良。アプリ内登録は未実装。既存共有の予定合計は再同期後に表示。
+
+STEP 15.4.5 v0.9.6: shared trip registration; login returns to share page for confirmation. Home has provisional saved list.
